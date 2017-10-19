@@ -87,3 +87,20 @@ https://api.test-ssp.republer.com/{METHOD}?access_token=token_{ACCESS_TOKEN}
 |[misc/geo-collapse](#miscgeo-collapse)|Схлопываение гео объектов|
 |[misc/geo-names](#miscgeo-names)|Получение название гео объектов по списку geo_id|
 |[misc/geo-countries](#miscgeo-countries)|Получение списка стран|
+
+
+
+# Форматы данных
+
+|Тип|Описание|
+|----|----|
+|Int|Целое число. `signed long`|
+|Float|Дробное 32 битное число.|
+|Double|Дробное 64 битное число.|
+|String|Текстовая строка|
+|Date|Дата в формате `YYYY-MM-DD`|
+|Datetime|Дата и время в формате `YYYY-MM-DD hh:mm:ss`|
+|Enum|Вариант из списка|
+|Url|Полноценный URL (в том числе схема)|
+|Domain|Только домен, без схемы и слешей|
+|EMail|Валидный E-Mail адрес|
