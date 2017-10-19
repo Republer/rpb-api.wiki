@@ -49,8 +49,8 @@ https://api.test-ssp.republer.com/{METHOD}?access_token=token_{ACCESS_TOKEN}
 |[site/set](/Republer/rpb-api/wiki/site-set)|Сохранение информации о сайте|
 |[site/suggest](/Republer/rpb-api/wiki/site-suggest)|Автосаджест по сайтам|
 |[site/get-code](/Republer/rpb-api/wiki/site-get-code)|Получение кода сайта|
-|[site/plug-list](Republer/rpb-api/wiki/site-plug-list)|Список заглушек сайта|
-|[site/report](Republer/rpb-api/wiki/site-report)|Отчет по списку сайтов|
+|[site/plug-list](/Republer/rpb-api/wiki/site-plug-list)|Список заглушек сайта|
+|[site/report](/Republer/rpb-api/wiki/site-report)|Отчет по списку сайтов|
 |[site/chart](#sitechart)|CSV данные для построения графика по сайтам|
 |[site/get-all](#siteget-all)|Получения списка всех сайтов аккаунта|
 |[site/get-plug](#siteget-plug)|Получение информации о заглушке|
