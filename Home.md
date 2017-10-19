@@ -34,7 +34,7 @@ https://api.test-ssp.republer.com/{METHOD}?access_token=token_{ACCESS_TOKEN}
 
 |Метод|Описание|
 |-----|--------|
-|[user/get](/Republer/rpb-api/wiki/user-get)|Информация о текущем пользователе|
+|[user/get](/Republer/rpb-api/wiki/user::get)|Информация о текущем пользователе|
 |[user/get-tokens](/Republer/rpb-api/wiki/user-get-tokens)|Получение списка токенов|
 |[user/create-tokens](/Republer/rpb-api/wiki/user-get)|Создание токена|
 |[user/excel-state](/Republer/rpb-api/wiki/user-excel-state)|Список и состояния Excel файлов|
