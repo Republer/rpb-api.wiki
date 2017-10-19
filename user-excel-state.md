@@ -12,7 +12,7 @@
 |Параметр|Тип|Описание|
 |-----|-----|-----|
 |excel_id|Int|ID excel файла.|
-|excel_state|Enum|Состояние генерации файла. Варианты: `prepare`, `cooking`, `ready`, `error`|
+|excel_state|Enum|Состояние генерации файла.                           Варианты: `prepare`, `cooking`, `ready`, `error`|
 |excel_title|String|Название отчет|
 |excel_date|Datetime|Дата и время генерации файла.|
 
