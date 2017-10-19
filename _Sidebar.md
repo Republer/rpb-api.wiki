@@ -12,3 +12,4 @@
 * [site/get](/Republer/rpb-api/wiki/site-get)
 * [site/set](/Republer/rpb-api/wiki/site-set)
 * [site/suggest](/Republer/rpb-api/wiki/site-suggest)
+* [site/get-code](/Republer/rpb-api/wiki/site-get-code)
