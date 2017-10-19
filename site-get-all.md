@@ -12,9 +12,9 @@
 ```json
 [
     {
-        "site_id" : 4111,
-        "site_name" : "Музыкальный онлайн-плеер.",
-        "site_url" : "ololo.fm"
+        "site_id" : 1111,
+        "site_name" : "Название сайта",
+        "site_url" : "example.com"
     }
 ]
 ```
