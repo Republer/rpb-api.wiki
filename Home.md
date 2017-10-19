@@ -1,1 +1,89 @@
-Welcome to the rpb-api wiki!
+# Обращение к API
+
+```
+https://api.test-ssp.republer.com/{METHOD}?access_token={ACCESS_TOKEN}
+```
+
+Получить `ACCESS_TOKEN` можно в личном кабинете `Republer` в профиле пользователя.
+При передаче входящих параметров, методы `GET` и `POST` равнозначны. Передавать можно как в одним методом, так и другим.
+  
+Срок жизни токена не ограничен, до момента его удаления или смены.  
+Токен может иметь ограничение на количество запросов в час и в сутки. При наличии ограничений на токен 
+сервер будет добавлять заголовки в ответ на запрос.
+
+* `X-RateDayLimit-Limit` - ограничение на количество запросов в сутки
+* `X-RateDayLimit-Remaining` - количество оставшихся запросов в сутки
+* `X-RateDayLimit-Reset` - дата и время обнуления счетчика (`timestamp`) 
+
+* `X-RateHourLimit-Limit` - ограничение на количество запросов в час
+* `X-RateHourLimit-Remaining` - количество оставшихся запросов  в час
+* `X-RateHourLimit-Reset` - дата и время обнуления счетчика (`timestamp`) 
+
+При достижении ограничения сервер начнет отдавать ошибку `429 Too Many Requests`. Подробнее про формат ошибок см. ниже.
+
+
+
+# Методы аккаунта
+
+|Метод|Описание|
+|-----|--------|
+|[account/get](#accountget)|Информация о текущем аккаунте|
+
+
+# Методы пользователя
+
+|Метод|Описание|
+|-----|--------|
+|[user/get](user/get.md)|Информация о текущем пользователе|
+|[user/get-tokens](#usergettokens)|Получение списка токенов|
+|[user/create-tokens](#usercreate-tokens)|Создание токена|
+|[user/excel-state](#userexcel-state)|Список и состояния Excel файлов|
+|[user/download-excel](#userdownload-excel)|Скачать Excel файл|
+
+
+# Методы сайта
+
+|Метод|Описание|
+|-----|--------|
+|[site/get](#siteget)|Получение информации о сайте|
+|[site/set](#siteset)|Сохранение информации о сайте|
+|[site/suggest](#sitesuggest)|Автосаджест по сайтам|
+|[site/get-code](#siteget-code)|Получение кода сайта|
+|[site/plug-list](#siteplug-list)|Список заглушек сайта|
+|[site/report](#sitereport)|Отчет по списку сайтов|
+|[site/chart](#sitechart)|CSV данные для построения графика по сайтам|
+|[site/get-all](#siteget-all)|Получения списка всех сайтов аккаунта|
+|[site/get-plug](#siteget-plug)|Получение информации о заглушке|
+|[site/set-plug](#siteset-plug)|Сохранение информации о заглушке|
+|[site/remove-plug](#siteremove-plug)|Удаление заглушки|
+|[site/report-plug](#sitereport-plug)|Отчет по заглушкам|
+|[site/set-page](#siteset-page)|Сохранение информации о странице|
+|[site/remove-page](#siteremove-page)|Удаление страницы|
+|[site/get-place](#siteget-place)|Получение информации о рекламном месте|
+|[site/set-place](#siteset-place)|Сохранение информации о рекламном месте|
+|[site/place-list](#siteplace-list)|Список рекламных мест|
+|[site/report-place](#sitereport-place)|Отчет по рекламным местам|
+|[site/chart-place](#sitechart-place)|CSV данные для построения графика по рекламным местам|
+
+
+# Методы по статистике
+
+|Метод|Описание|
+|-----|--------|
+|[stat/period](#statperiod)|Отчет по динамике|
+|[stat/geometry](#statgeometry)|Отчет по геометриям|
+|[stat/dsp](#statdsp)|Отчет по DSP (если доступе)|
+|[stat/geo](#statgeo)|Отчет по географии|
+
+
+
+# Общие методы
+
+|Метод|Описание|
+|-----|--------|
+|[geometry/list](#geometry/list)|Получение всех геометрий|
+|[misc/get-categories](#miscget-categories)|Получение всех категорий|
+|[misc/geo-suggest](#miscgeo-suggest)|Автосаджест по гео объектам|
+|[misc/geo-collapse](#miscgeo-collapse)|Схлопываение гео объектов|
+|[misc/geo-names](#miscgeo-names)|Получение название гео объектов по списку geo_id|
+|[misc/geo-countries](#miscgeo-countries)|Получение списка стран|
