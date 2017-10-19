@@ -7,3 +7,8 @@
 * [user/create-tokens](/Republer/rpb-api/wiki/user-create-tokens)
 * [user/excel-state](/Republer/rpb-api/wiki/user-excel-state)
 * [user/download-excel](/Republer/rpb-api/wiki/user-download-excel)
+
+# site
+* [site/get](/Republer/rpb-api/wiki/site-get)
+* [site/set](/Republer/rpb-api/wiki/site-set)
+* [site/suggest](/Republer/rpb-api/wiki/site-suggest)
