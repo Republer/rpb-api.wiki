@@ -1,3 +1,6 @@
+# account
+* [account/get](/Republer/rpb-api/wiki/account-get)
+
 # user
 * [user/get](/Republer/rpb-api/wiki/user-get)
 * [user/get-tokens](/Republer/rpb-api/wiki/user-get-tokens)
