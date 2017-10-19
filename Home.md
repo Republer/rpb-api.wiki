@@ -1,7 +1,7 @@
 # Обращение к API
 
 ```
-https://api.test-ssp.republer.com/{METHOD}?access_token={ACCESS_TOKEN}
+https://api.test-ssp.republer.com/{METHOD}?access_token=token_{ACCESS_TOKEN}
 ```
 
 Получить `ACCESS_TOKEN` можно в личном кабинете `Republer` в профиле пользователя.
