@@ -34,7 +34,7 @@ https://api.test-ssp.republer.com/{METHOD}?access_token={ACCESS_TOKEN}
 
 |Метод|Описание|
 |-----|--------|
-|[user/get](user/get.md)|Информация о текущем пользователе|
+|[user/get](user-get)|Информация о текущем пользователе|
 |[user/get-tokens](#usergettokens)|Получение списка токенов|
 |[user/create-tokens](#usercreate-tokens)|Создание токена|
 |[user/excel-state](#userexcel-state)|Список и состояния Excel файлов|
