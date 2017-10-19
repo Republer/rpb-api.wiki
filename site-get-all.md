@@ -12,11 +12,9 @@
 ```json
 [
     {
-        site_bundle : null,
-        site_id : 4111,
-        site_name : "Музыкальный онлайн-плеер.",
-        site_type: "site",
-        site_url : "ololo.fm"
+        "site_id" : 4111,
+        "site_name" : "Музыкальный онлайн-плеер.",
+        "site_url" : "ololo.fm"
     }
 ]
 ```
