@@ -45,9 +45,9 @@ https://api.test-ssp.republer.com/{METHOD}?access_token=token_{ACCESS_TOKEN}
 
 |Метод|Описание|
 |-----|--------|
-|[site/get](#siteget)|Получение информации о сайте|
-|[site/set](#siteset)|Сохранение информации о сайте|
-|[site/suggest](#sitesuggest)|Автосаджест по сайтам|
+|[site/get](/Republer/rpb-api/wiki/site-get)|Получение информации о сайте|
+|[site/set](/Republer/rpb-api/wiki/site-set)|Сохранение информации о сайте|
+|[site/suggest](/Republer/rpb-api/wiki/site-suggest)|Автосаджест по сайтам|
 |[site/get-code](#siteget-code)|Получение кода сайта|
 |[site/plug-list](#siteplug-list)|Список заглушек сайта|
 |[site/report](#sitereport)|Отчет по списку сайтов|
