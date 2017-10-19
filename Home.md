@@ -101,6 +101,6 @@ https://api.test-ssp.republer.com/{METHOD}?access_token=token_{ACCESS_TOKEN}
 |Date|Дата в формате `YYYY-MM-DD`|
 |Datetime|Дата и время в формате `YYYY-MM-DD hh:mm:ss`|
 |Enum|Вариант из списка|
-|Url|URL с протоколом (`http://example.com/path/path.html?a=b`)|
+|Url|URL с протоколом [https://ru.wikipedia.org/wiki/URL](https://ru.wikipedia.org/wiki/URL)|
 |Domain|Доменное имя - [https://ru.wikipedia.org/wiki/Доменное_имя](https://ru.wikipedia.org/wiki/Доменное_имя)|
 |EMail|Валидный E-Mail адрес|
