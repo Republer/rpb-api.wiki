@@ -51,29 +51,29 @@ https://api.test-ssp.republer.com/{METHOD}?access_token=token_{ACCESS_TOKEN}
 |[site/get-code](/Republer/rpb-api/wiki/site-get-code)|Получение кода сайта|
 |[site/plug-list](/Republer/rpb-api/wiki/site-plug-list)|Список заглушек сайта|
 |[site/report](/Republer/rpb-api/wiki/site-report)|Отчет по списку сайтов|
-|[site/chart](#sitechart)|CSV данные для построения графика по сайтам|
-|[site/get-all](#siteget-all)|Получения списка всех сайтов аккаунта|
-|[site/get-plug](#siteget-plug)|Получение информации о заглушке|
-|[site/set-plug](#siteset-plug)|Сохранение информации о заглушке|
-|[site/remove-plug](#siteremove-plug)|Удаление заглушки|
-|[site/report-plug](#sitereport-plug)|Отчет по заглушкам|
-|[site/set-page](#siteset-page)|Сохранение информации о странице|
-|[site/remove-page](#siteremove-page)|Удаление страницы|
-|[site/get-place](#siteget-place)|Получение информации о рекламном месте|
-|[site/set-place](#siteset-place)|Сохранение информации о рекламном месте|
-|[site/place-list](#siteplace-list)|Список рекламных мест|
-|[site/report-place](#sitereport-place)|Отчет по рекламным местам|
-|[site/chart-place](#sitechart-place)|CSV данные для построения графика по рекламным местам|
+|[site/chart](/Republer/rpb-api/wiki/site-chart)|CSV данные для построения графика по сайтам|
+|[site/get-all](/Republer/rpb-api/wiki/site-get-all)|Получения списка всех сайтов аккаунта|
+|[site/get-plug](/Republer/rpb-api/wiki/site-get-plug)|Получение информации о заглушке|
+|[site/set-plug](/Republer/rpb-api/wiki/site-set-plug)|Сохранение информации о заглушке|
+|[site/remove-plug](/Republer/rpb-api/wiki/site-remove-plug)|Удаление заглушки|
+|[site/report-plug](/Republer/rpb-api/wiki/site-report-plug)|Отчет по заглушкам|
+|[site/set-page](/Republer/rpb-api/wiki/site-set-page)|Сохранение информации о странице|
+|[site/remove-page](/Republer/rpb-api/wiki/site-remove-page)|Удаление страницы|
+|[site/get-place](/Republer/rpb-api/wiki/site-get-place)|Получение информации о рекламном месте|
+|[site/set-place](/Republer/rpb-api/wiki/site-set-place)|Сохранение информации о рекламном месте|
+|[site/place-list](/Republer/rpb-api/wiki/site-place-list)|Список рекламных мест|
+|[site/report-place](/Republer/rpb-api/wiki/site-report-place)|Отчет по рекламным местам|
+|[site/chart-place](/Republer/rpb-api/wiki/site-chart-place)|CSV данные для построения графика по рекламным местам|
 
 
 # Методы по статистике
 
 |Метод|Описание|
 |-----|--------|
-|[stat/period](#statperiod)|Отчет по динамике|
-|[stat/geometry](#statgeometry)|Отчет по геометриям|
-|[stat/dsp](#statdsp)|Отчет по DSP (если доступе)|
-|[stat/geo](#statgeo)|Отчет по географии|
+|[stat/period](/Republer/rpb-api/wiki/stat-period)|Отчет по динамике|
+|[stat/geometry](/Republer/rpb-api/wiki/stat-geometry)|Отчет по геометриям|
+|[stat/dsp](/Republer/rpb-api/wiki/stat-dsp)|Отчет по DSP (если доступе)|
+|[stat/geo](/Republer/rpb-api/wiki/stat-geo)|Отчет по географии|
 
 
 
@@ -81,12 +81,12 @@ https://api.test-ssp.republer.com/{METHOD}?access_token=token_{ACCESS_TOKEN}
 
 |Метод|Описание|
 |-----|--------|
-|[geometry/list](#geometry/list)|Получение всех геометрий|
-|[misc/get-categories](#miscget-categories)|Получение всех категорий|
-|[misc/geo-suggest](#miscgeo-suggest)|Автосаджест по гео объектам|
-|[misc/geo-collapse](#miscgeo-collapse)|Схлопываение гео объектов|
-|[misc/geo-names](#miscgeo-names)|Получение название гео объектов по списку geo_id|
-|[misc/geo-countries](#miscgeo-countries)|Получение списка стран|
+|[geometry/list](/Republer/rpb-api/wiki/geometry-list)|Получение всех геометрий|
+|[misc/get-categories](/Republer/rpb-api/wiki/misc-get-categories)|Получение всех категорий|
+|[misc/geo-suggest](/Republer/rpb-api/wiki/misc-geo-suggest)|Автосаджест по гео объектам|
+|[misc/geo-collapse](/Republer/rpb-api/wiki/misc-geo-collapse)|Схлопываение гео объектов|
+|[misc/geo-names](/Republer/rpb-api/wiki/misc-geo-names)|Получение название гео объектов по списку geo_id|
+|[misc/geo-countries](/Republer/rpb-api/wiki/misc-geo-countries)|Получение списка стран|
 
 
 
