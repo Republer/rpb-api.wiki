@@ -28,6 +28,7 @@
 * [site/get-place](/Republer/rpb-api/wiki/site-get-place)
 * [site/set-place](/Republer/rpb-api/wiki/site-set-place)
 * [site/place-list](/Republer/rpb-api/wiki/site-place-list)
+* [site/set-place-fp](/Republer/rpb-api/wiki/site-set-place-fp)
 * [site/report-place](/Republer/rpb-api/wiki/site-report-place)
 * [site/chart-place](/Republer/rpb-api/wiki/site-chart-place)
 
