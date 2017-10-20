@@ -36,7 +36,6 @@
 # stat
 * [stat/period](/Republer/rpb-api/wiki/stat-period)
 * [stat/geometry](/Republer/rpb-api/wiki/stat-geometry)
-* [stat/dsp](/Republer/rpb-api/wiki/stat-dsp)
 * [stat/geo](/Republer/rpb-api/wiki/stat-geo)
 
 
