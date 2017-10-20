@@ -17,7 +17,6 @@
 * [site/get-code](/Republer/rpb-api/wiki/site-get-code)
 * [site/plug-list](/Republer/rpb-api/wiki/site-plug-list)
 * [site/report](/Republer/rpb-api/wiki/site-report)
-* [site/chart](/Republer/rpb-api/wiki/site-chart)
 * [site/get-all](/Republer/rpb-api/wiki/site-get-all)
 * [site/get-plug](/Republer/rpb-api/wiki/site-get-plug)
 * [site/set-plug](/Republer/rpb-api/wiki/site-set-plug)
@@ -30,7 +29,6 @@
 * [site/place-list](/Republer/rpb-api/wiki/site-place-list)
 * [site/set-place-fp](/Republer/rpb-api/wiki/site-set-place-fp)
 * [site/report-place](/Republer/rpb-api/wiki/site-report-place)
-* [site/chart-place](/Republer/rpb-api/wiki/site-chart-place)
 
 
 # stat
