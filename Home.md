@@ -62,6 +62,7 @@ https://api.test-ssp.republer.com/{METHOD}?access_token=token_{ACCESS_TOKEN}
 |[site/get-place](/Republer/rpb-api/wiki/site-get-place)|Получение информации о рекламном месте|
 |[site/set-place](/Republer/rpb-api/wiki/site-set-place)|Сохранение информации о рекламном месте|
 |[site/place-list](/Republer/rpb-api/wiki/site-place-list)|Список рекламных мест|
+|[site/set-place-fp](/Republer/rpb-api/wiki/site-set-place-fp)|Массовая смена Floor Price рекламным местам|
 |[site/report-place](/Republer/rpb-api/wiki/site-report-place)|Отчет по рекламным местам|
 |[site/chart-place](/Republer/rpb-api/wiki/site-chart-place)|CSV данные для построения графика по рекламным местам|
 
