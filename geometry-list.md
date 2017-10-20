@@ -19,7 +19,6 @@
         "geometry_delay": 0,
         "geometry_priority": 100,
         "wait_for_display": false
-    },
-    ...
+    }
 ]
 ```
