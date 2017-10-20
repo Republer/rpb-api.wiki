@@ -45,6 +45,3 @@
 # misc
 * [misc/get-categories](/Republer/rpb-api/wiki/misc-get-categories)
 * [misc/geo-suggest](/Republer/rpb-api/wiki/misc-geo-suggest)
-* [misc/geo-collapse](/Republer/rpb-api/wiki/misc-geo-collapse)
-* [misc/geo-names](/Republer/rpb-api/wiki/misc-geo-names)
-* [misc/geo-countries](/Republer/rpb-api/wiki/misc-geo-countries)
