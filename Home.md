@@ -51,7 +51,6 @@ https://api.test-ssp.republer.com/{METHOD}?access_token=token_{ACCESS_TOKEN}
 |[site/get-code](/Republer/rpb-api/wiki/site-get-code)|Получение кода сайта|
 |[site/plug-list](/Republer/rpb-api/wiki/site-plug-list)|Список заглушек сайта|
 |[site/report](/Republer/rpb-api/wiki/site-report)|Отчет по списку сайтов|
-|[site/chart](/Republer/rpb-api/wiki/site-chart)|CSV данные для построения графика по сайтам|
 |[site/get-all](/Republer/rpb-api/wiki/site-get-all)|Получения списка всех сайтов аккаунта|
 |[site/get-plug](/Republer/rpb-api/wiki/site-get-plug)|Получение информации о заглушке|
 |[site/set-plug](/Republer/rpb-api/wiki/site-set-plug)|Сохранение информации о заглушке|
@@ -64,7 +63,6 @@ https://api.test-ssp.republer.com/{METHOD}?access_token=token_{ACCESS_TOKEN}
 |[site/place-list](/Republer/rpb-api/wiki/site-place-list)|Список рекламных мест|
 |[site/set-place-fp](/Republer/rpb-api/wiki/site-set-place-fp)|Массовая смена Floor Price рекламным местам|
 |[site/report-place](/Republer/rpb-api/wiki/site-report-place)|Отчет по рекламным местам|
-|[site/chart-place](/Republer/rpb-api/wiki/site-chart-place)|CSV данные для построения графика по рекламным местам|
 
 
 # Методы по статистике
