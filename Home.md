@@ -82,11 +82,6 @@ https://api.test-ssp.republer.com/{METHOD}?access_token=token_{ACCESS_TOKEN}
 |-----|--------|
 |[geometry/list](/Republer/rpb-api/wiki/geometry-list)|Получение всех геометрий|
 |[misc/get-categories](/Republer/rpb-api/wiki/misc-get-categories)|Получение всех категорий|
-|[misc/geo-suggest](/Republer/rpb-api/wiki/misc-geo-suggest)|Автосаджест по гео объектам|
-|[misc/geo-collapse](/Republer/rpb-api/wiki/misc-geo-collapse)|Схлопываение гео объектов|
-|[misc/geo-names](/Republer/rpb-api/wiki/misc-geo-names)|Получение название гео объектов по списку geo_id|
-|[misc/geo-countries](/Republer/rpb-api/wiki/misc-geo-countries)|Получение списка стран|
-
 
 
 # Форматы данных
