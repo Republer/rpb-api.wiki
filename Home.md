@@ -73,9 +73,7 @@ https://api.test-ssp.republer.com/{METHOD}?access_token=token_{ACCESS_TOKEN}
 |-----|--------|
 |[stat/period](/Republer/rpb-api/wiki/stat-period)|Отчет по динамике|
 |[stat/geometry](/Republer/rpb-api/wiki/stat-geometry)|Отчет по геометриям|
-|[stat/dsp](/Republer/rpb-api/wiki/stat-dsp)|Отчет по DSP (если доступе)|
 |[stat/geo](/Republer/rpb-api/wiki/stat-geo)|Отчет по географии|
-
 
 
 # Общие методы
