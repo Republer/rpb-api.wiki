@@ -1,4 +1,4 @@
-# site/report-plug
+# site/remove-plug
 
 Удаление заглушки.
  
