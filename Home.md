@@ -1,4 +1,4 @@
-# Обращение к API
+# Запрос к API
 
 ```
 https://api.test-ssp.republer.com/{METHOD}?access_token=token_{ACCESS_TOKEN}
