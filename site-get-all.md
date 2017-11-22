@@ -14,7 +14,8 @@
     {
         "site_id" : 1111,
         "site_name" : "Название сайта",
-        "site_url" : "example.com"
+        "site_url" : "example.com",
+        "site_status" : "active"
     }
 ]
 ```
