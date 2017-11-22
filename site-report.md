@@ -11,4 +11,4 @@
 |site_url|String|URL сайта|
 |site_name|String|Название сайта|
 |site_regdate|Datetime|Дата регистрации сайта|
-|site_status|Enum|Статус сайта - 'active','moderation','suspended','declined','archive','banned','deleted'|
+|site_status|Enum|Статус сайта: active,moderation,suspended,declined,archive,banned|
