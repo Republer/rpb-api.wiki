@@ -70,6 +70,7 @@ https://api.test-ssp.republer.com/{METHOD}?access_token=token_{ACCESS_TOKEN}
 |Метод|Описание|
 |-----|--------|
 |[stat/period](/Republer/rpb-api/wiki/stat-period)|Отчет по динамике|
+|[stat/place](/Republer/rpb-api/wiki/stat-place)|Отчет по рекламным местам|
 |[stat/geometry](/Republer/rpb-api/wiki/stat-geometry)|Отчет по геометриям|
 |[stat/geo](/Republer/rpb-api/wiki/stat-geo)|Отчет по географии|
 
