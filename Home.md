@@ -63,6 +63,9 @@ https://api.test-ssp.republer.com/{METHOD}?access_token=token_{ACCESS_TOKEN}
 |[site/place-list](/Republer/rpb-api/wiki/site-place-list)|Список рекламных мест|
 |[site/set-place-fp](/Republer/rpb-api/wiki/site-set-place-fp)|Массовая смена Floor Price рекламным местам|
 |[site/report-place](/Republer/rpb-api/wiki/site-report-place)|Отчет по рекламным местам|
+|[site/get-video-imps](/Republer/rpb-api/wiki/site-get-video-imps)|Список Video Impression|
+|[site/set-video-imps](/Republer/rpb-api/wiki/site-set-video-imps)|Сохранение информации о Video Impression|
+|[site/rm-video-imps](/Republer/rpb-api/wiki/site-rm-video-imps)|Удаление Video Impression|
 
 
 # Методы по статистике
