@@ -29,7 +29,9 @@
 * [site/place-list](/Republer/rpb-api/wiki/site-place-list)
 * [site/set-place-fp](/Republer/rpb-api/wiki/site-set-place-fp)
 * [site/report-place](/Republer/rpb-api/wiki/site-report-place)
-
+* [site/get-video-imps](/Republer/rpb-api/wiki/site-get-video-imps)
+* [site/set-video-imps](/Republer/rpb-api/wiki/site-set-video-imps)
+* [site/rm-video-imps](/Republer/rpb-api/wiki/site-rm-video-imps)
 
 # stat
 * [stat/period](/Republer/rpb-api/wiki/stat-period)
